@@ -5,3 +5,9 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: SO2 diagnostic package updates
+MD5Sum:
+ 0561dcdae2904c93c6c1c8b7ae63a9ea 442 Packages
+ 777a7209b41d1604d8eed43fd6f35a85 343 Packages.gz
+SHA256:
+ ffe890843c10440eabfaa6279056b827d0a399c25c165b4a960a57ee87e5e9d8 442 Packages
+ 542c0a8b2afac5f492248effd560e51605efc37170859892188417d15a82a2e3 343 Packages.gz
