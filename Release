@@ -2,12 +2,14 @@ Origin: SO2 Diagnostics
 Label: SO2 Diagnostics
 Suite: stable
 Codename: ios
-Architectures: iphoneos-arm64
+Architectures: iphoneos-arm64e
 Components: main
 Description: SO2 diagnostic package updates
 MD5Sum:
- 0561dcdae2904c93c6c1c8b7ae63a9ea 442 Packages
- 777a7209b41d1604d8eed43fd6f35a85 343 Packages.gz
+ 381cb78eeccc43cc6da3e29438359f8e 467 Packages
+ c8c60a949924f77c27402e721122e365 361 Packages.gz
+ c75bd90b43d22e5c4e26d2dd20525f3e 396 Packages.bz2
 SHA256:
- ffe890843c10440eabfaa6279056b827d0a399c25c165b4a960a57ee87e5e9d8 442 Packages
- 542c0a8b2afac5f492248effd560e51605efc37170859892188417d15a82a2e3 343 Packages.gz
+ 19626541c2bf3924ff313754738e2d7e8385ae5295bb8add83fa4c34cac8f224 467 Packages
+ 6ab52d33e785e234f950bca1073028e57f94f18cf32bb4d5bd940b90b68847e5 361 Packages.gz
+ 38510e7d10b5a72de436609927b9830acc772869607adbce3afa8f59ebea064c 396 Packages.bz2
