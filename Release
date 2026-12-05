@@ -1,0 +1,7 @@
+Origin: SO2 Diagnostics
+Label: SO2 Diagnostics
+Suite: stable
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: SO2 diagnostic package updates

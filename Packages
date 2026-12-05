@@ -1,0 +1,14 @@
+Package: com.codex.so2probe
+Name: SO2 Injector Probe
+Version: 0.2.3
+Architecture: iphoneos-arm64
+Description: Launcher and runtime inventory diagnostics for Standoff 2 1.1.0
+Maintainer: Codex
+Author: Codex
+Section: Tweaks
+Depends: firmware (>= 16.0), ellekit
+Filename: ./com.codex.so2probe_0.2.3_iphoneos-arm64.deb
+Size: 13522
+MD5sum: 1d64c052c7c3a63d8e1873ea9d871bdb
+SHA256: 106839d2d8422c3f1c4a1741fb6788631fc15d74acd6c200a6d2bfe032cee750
+
